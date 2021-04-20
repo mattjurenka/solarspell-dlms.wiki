@@ -4,6 +4,5 @@ We use SonarCloud to discover bugs, show code smells, and find duplicate code bl
 ### [Dependabot](https://github.com/mattjurenka/solarspell-dlms/security/dependabot)
 Dependabot is a GitHub feature that automatically detects and reports security vulnerability. If you see a dependabot alert please report it to the person responsible for security.
 
-### Frontend Diagram
+### [Frontend Diagram](https://raw.githubusercontent.com/mattjurenka/solarspell-dlms/master/doc/frontend.svg)
 
-![](https://raw.githubusercontent.com/mattjurenka/solarspell-dlms/master/doc/frontend.svg)
