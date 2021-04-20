@@ -9,3 +9,18 @@ Contains name of the metadata (ex Spanish) and a foreign key pointing to its typ
 
 ### Content
 Represents SolarSPELL content files. Contains a number of fields like published_date and additional_notes. Also contains a many to many relationship with all its metadata.
+
+### LibLayoutImage
+Represents an uploaded image file to be used with the SolarSPELL UI. At time of writing used for the Logo, Library-level, and Module-level banner.
+
+### User
+Used to indicate who created a Library Version. At time of writing this is an incomplete feature.
+
+### LibraryModule
+Represents an uploaded zip file that can be used as addditional content to the SolarSPELL. Has a foreign key to its image.
+
+### LibraryVersion
+Holds all information associated with a Library Version (ex Pacific Islands or East Africa). Has foreign keys to its banner image and user. Also has a many to many field with all its library modules, and all metadata types that should be included in the generated UI.
+
+### LibraryFolder
+This is how LibraryVersions store content. LibraryFolders have a foreign key to the version they are part of, as well as to the logo image. It has a many to many relationship with all content stored in the folder. LibraryFolders are recursive, as they contain a foreign key to the parent LibraryFolder. If this foreign key is null the LibraryFolder will be a root level folder.
