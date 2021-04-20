@@ -2,6 +2,8 @@
 
 [TypeScript Handbook](https://www.typescriptlang.org/assets/typescript-handbook.pdf)
 
+[React Documentation](https://reactjs.org/docs/getting-started.html)
+
 [Django Documentation](https://docs.djangoproject.com)
 
-[React Documentation](https://reactjs.org/docs/getting-started.html)
+[Django Rest Framework](https://www.django-rest-framework.org/)
