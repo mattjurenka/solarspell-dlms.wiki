@@ -26,6 +26,6 @@ Holds all information associated with a Library Version (ex Pacific Islands or E
 This is how LibraryVersions store content. LibraryFolders have a foreign key to the version they are part of, as well as to the logo image. It has a many to many relationship with all content stored in the folder. LibraryFolders are recursive, as they contain a foreign key to the parent LibraryFolder. If this foreign key is null the LibraryFolder will be a root level folder.
 
 ### Database Diagram
-The following is a model diagram that can be generated using `./manage.py graph_models -a -o ./doc/model.png`. The left and middle graphs are what Django and DRF generate for us. The right graph is what is defined in our models.py. The lines between models represent relationships. A line with one dot represents a foreign key on the model with the dot to the model without. A line with two dots represents a many to many relationship.
+The following is a model diagram that can be generated using `./manage.py graph_models -a -o ./doc/model.png`. The left and middle graphs are what Django and DRF generate for us. The right graph is what is defined in our models.py. The lines between models represent relationships. A line with one dot represents a foreign key on the model with the dot to the model without. A line with two dots represents a many to many relationship. This image is best viewed by opening in a new tab.
 
 ![](https://raw.githubusercontent.com/mattjurenka/solarspell-dlms/master/doc/model.png)
