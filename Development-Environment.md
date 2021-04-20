@@ -1,6 +1,6 @@
 ### TypeScript
 
-This project uses TypeScript, a way of adding types to JS. TypeScript does not actually add any code to the compiled output, all it does is tell us when we are doing something wrong and help us understand what the output and input of helper functions will be.
+This project uses TypeScript, a way of adding types to JS. TypeScript does not actually add any code to the compiled output, all it does is tell us when we are using variables in the wrong way and help us understand what the output and input types of external functions will be.
 
 [TypeScript](https://www.typescriptlang.org/assets/typescript-handbook.pdf)
 
