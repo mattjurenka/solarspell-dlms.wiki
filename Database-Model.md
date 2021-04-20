@@ -24,3 +24,5 @@ Holds all information associated with a Library Version (ex Pacific Islands or E
 
 ### LibraryFolder
 This is how LibraryVersions store content. LibraryFolders have a foreign key to the version they are part of, as well as to the logo image. It has a many to many relationship with all content stored in the folder. LibraryFolders are recursive, as they contain a foreign key to the parent LibraryFolder. If this foreign key is null the LibraryFolder will be a root level folder.
+
+![](https://raw.githubusercontent.com/mattjurenka/solarspell-dlms/master/doc/model.png)
