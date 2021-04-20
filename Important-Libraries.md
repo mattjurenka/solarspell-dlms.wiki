@@ -3,6 +3,9 @@
 ### [Material UI](https://material-ui.com/)
 Material UI provides consistent and good looking React components. Developed by Google.
 
+### [Lodash](https://lodash.com/)
+Extremely useful utility operation. Make sure to import functions like the following: `import map from 'lodash/map'`
+
 ### [Axios](https://github.com/axios/axios)
 Axios is an HTTP client that is way easier to use than the default browser methods.
 
