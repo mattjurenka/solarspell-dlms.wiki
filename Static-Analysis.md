@@ -6,3 +6,4 @@ Dependabot is a GitHub feature that automatically detects and reports security v
 
 ### [Frontend Diagram](https://raw.githubusercontent.com/mattjurenka/solarspell-dlms/master/doc/frontend.svg)
 
+The above diagram can be generated using `npx arkit -f ./frontend/src/js/index.tsx -o ./doc/frontend.svg`
